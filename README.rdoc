@@ -1,3 +1,6 @@
-=== WE'VE MOVED:
+= minitest-rails-shoulda
 
-Please use https://github.com/newleaders/minitest-rails-shoulda
+This repository is archived and is no longer maintained.
+
+Development moved to https://github.com/newleaders/minitest-rails-shoulda in 2013.
+The original history and issue discussions remain available here for reference.
